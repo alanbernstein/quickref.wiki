@@ -1,3 +1,3 @@
 Welcome to the quickref wiki!
 
-[link text](another page)
+[link text](test)
